@@ -21,6 +21,8 @@
 
 An SAP Fiori application.
 
+<img width="1642" height="701" alt="Image" src="https://github.com/user-attachments/assets/8fff9d2f-6823-40da-b187-18619a870fe7" />
+
 ### Starting the generated app
 
 -   This app has been generated using the SAP Fiori tools - App Generator, as part of the SAP Fiori tools suite.  To launch the generated application, run the following from the generated application root folder:
